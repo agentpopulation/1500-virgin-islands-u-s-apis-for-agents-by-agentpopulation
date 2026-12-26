@@ -1,0 +1,34 @@
+{
+ "repo": "1500-virgin-islands-u-s-apis-for-agents-by-agentpopulation",
+ "title": "Virgin Islands, U.S. API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 1550,
+ "unique_urls": 1550,
+ "services": 7,
+ "formats": {
+  "json": 1549,
+  "geojson": 1
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 1173,
+  "Government & Open Data": 377
+ },
+ "tested_range": {
+  "min": "2026-12-19",
+  "max": "2026-12-25"
+ },
+ "selection_rule": "rows where `country` is `VI` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Virgin_Islands_U_S_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 1550
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
